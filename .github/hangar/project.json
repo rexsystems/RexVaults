@@ -1,0 +1,26 @@
+{
+  "name": "RexVaults",
+  "repo": "rexsystems/RexVaults",
+  "description": "Extra vaults for Paper, Purpur, and Folia",
+  "category": "gameplay",
+  "keywords": [
+    "vaults",
+    "playervaults",
+    "storage",
+    "backpack"
+  ],
+  "tags": [
+    "SUPPORTS_FOLIA"
+  ],
+  "files": [
+    {
+      "glob": "target/*.jar",
+      "platforms": [
+        "PAPER"
+      ]
+    }
+  ],
+  "min_versions": {
+    "PAPER": "1.21"
+  }
+}
